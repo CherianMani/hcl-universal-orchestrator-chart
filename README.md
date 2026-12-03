@@ -390,9 +390,9 @@ On multitenant environments, you can edit the display name used for email notifi
 You can create an AI agent using three different agent types: External MCP, Basic, and Agentic AI Builder. For more information, see [Managing agent types in the AI agent
 ](https://help.hcl-software.com/UnO/ContinuousDelivery/Orchestrating/to_manage_agent_types.html).
 
-**Generative workflows and knowledge base**
+**Generative AI features**
 
-You can enable the generative features of the AI Agent for both workflow generation and generative knowledge base by setting the following parameter in the **values.yaml** file of the Helm chart to true:
+You can enable the generative features by setting the following parameter in the **values.yaml** file of the Helm chart to true:
 
     uno.config.genai.enabled: true
 
@@ -405,7 +405,10 @@ Add your MHS details to your `values.yaml` configuration:
       licenseServerUrl: [https://api.hcltechsw.com](https://api.hcltechsw.com)                            
 	  # Key of Deployment on MHS license server
       licenseServerKey: "<your_mhs_license_server_key>"
- 
+
+**AI Agents**
+
+You can create an AI agent using three different agent types: External MCP, Basic, and Agentic AI Builder. For more information, see [Managing agent types in the AI agent](https://help.hcl-software.com/UnO/ContinuousDelivery/Orchestrating/Focused_Scenarios/AIagent/c_parent_config_aiagent.html) 
 
 
 **Webhook payload limits**
